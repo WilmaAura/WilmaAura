@@ -1,11 +1,22 @@
 # WilmaAura
 
-Networking & Cybersecurity.
+Focused on **Networking** & **Cybersecurity**.
 
-- **Languages:** `Python` · `C++` · `C`
-- **Tools:** `Nmap` · `Ghidra` · `Burp Suite`
+### Tech Stack
 
-## Weekly Activity
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,c&theme=dark" alt="Python, C++, C" />
+</p>
+
+### Security Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Nmap-242938?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Ghidra-242938?style=for-the-badge" alt="Ghidra" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-242938?style=for-the-badge" alt="Burp Suite" />
+</p>
+
+## 📈 Weekly Activity
 
 <!--START_SECTION:waka-->
 
@@ -18,3 +29,8 @@ Markdown         11 mins               ▓░░░░░░░░░░░░�
 ```
 
 <!--END_SECTION:waka-->
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WilmaAura&theme=dark" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=wilmaaura&layout=compact&theme=dark&display_format=abbreviated" width="48%" />
+</p>
