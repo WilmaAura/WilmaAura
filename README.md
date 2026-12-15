@@ -1,8 +1,6 @@
 # WilmaAura
 
-Focused on **Networking** & **Cybersecurity**.
-
-### Tech Stack
+###Tech Stack
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,cpp,c&theme=dark" alt="Python, C++, C" />
