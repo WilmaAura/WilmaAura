@@ -31,6 +31,9 @@ Markdown         11 mins               ▓░░░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WilmaAura&theme=dark" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=wilmaaura&layout=compact&theme=dark&display_format=abbreviated" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=WilmaAura&theme=dark" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=wilmaaura&layout=compact&theme=dark&display_format=abbreviated&custom_title=Language%20Stats" alt="Language Stats" />
 </p>
